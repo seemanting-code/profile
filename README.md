@@ -22,6 +22,9 @@ Rule-based prioritisation of risky transactions in the simulated PaySim dataset.
 - Limitations stated plainly: simulated data, and AI notes are drafts, not verified decisions
 
 
+### [ATO Fraud Triage](https://github.com/seemanting-code/ato-fraud-triage)
+Finding possible account-takeover groups through shared devices and IP addresses, with a local AI model drafting evidence-based case notes for a human investigator. Includes an office-network decoy to test false positives, and a comparison of two prompt versions — including where the second version got worse.
+
 ## How I work with AI
 
 - AI prepares evidence and drafts; a person owns the decision.
