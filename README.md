@@ -21,8 +21,6 @@ Rule-based prioritisation of risky transactions in the simulated PaySim dataset.
 - Documented a failed direction (chain/ring clustering) and the decision to switch approach
 - Limitations stated plainly: simulated data, and AI notes are drafts, not verified decisions
 
-### [ATO-to-Mule Withdrawal Detection](https://github.com/seemanting-code/ato-mule-demo)
-Detecting when a compromised crypto-exchange account is quickly emptied to a new or shared mule destination, so the withdrawal can be held for step-up verification. Scores recent security changes, country mismatch, first-time destinations, and destinations shared by multiple accounts, tested against hard negatives that look like takeover but behave like customers. The threshold is treated as a balance of security, customer friction, and analyst capacity.
 
 ## How I work with AI
 
